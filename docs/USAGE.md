@@ -101,12 +101,10 @@ those under the `environment` of the `dockerproxy` service.
 
 ## Building the images yourself
 
-With `patrolon-protocol` checked out next to this repository, from their parent
-folder:
+In this repository:
 
 ```sh
-docker build -f patrolon-agent-linux/Dockerfile --target agent \
-  -t ghcr.io/patrolon/patrolon-agent-linux:latest .
+docker build --target agent -t ghcr.io/patrolon/patrolon-agent-linux:latest .
 ```
 
 The proxy image is built in its

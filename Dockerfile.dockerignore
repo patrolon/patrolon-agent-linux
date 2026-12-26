@@ -1,8 +1,0 @@
-*
-!patrolon-protocol
-!patrolon-agent-linux/go.mod
-!patrolon-agent-linux/go.sum
-!patrolon-agent-linux/src
-!patrolon-agent-linux/LICENSE
-**/.git
-**/node_modules
